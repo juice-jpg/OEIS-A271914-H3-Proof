@@ -1,0 +1,20 @@
+name = "three_rows"
+defaultTargets = ["Proof"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "OMAStatements"
+
+[[lean_lib]]
+name = "OMAReductions"
+
+[[lean_lib]]
+name = "Proof"

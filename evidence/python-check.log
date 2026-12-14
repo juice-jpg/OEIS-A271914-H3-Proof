@@ -1,0 +1,14 @@
+construction tests: 29 sizes, 299576 triples
+n= 1  valid=      8  maximum= 3  maximizers=1
+n= 2  valid=     33  maximum= 4  maximizers=1
+n= 3  valid=    106  maximum= 4  maximizers=12
+n= 4  valid=    352  maximum= 5  maximizers=4
+n= 5  valid=   1165  maximum= 6  maximizers=14
+n= 6  valid=   4054  maximum= 8  maximizers=3
+n= 7  valid=  12675  maximum= 8  maximizers=23
+n= 8  valid=  41181  maximum=10  maximizers=2
+n= 9  valid= 120303  maximum=10  maximizers=14
+n=10  valid= 374030  maximum=12  maximizers=2
+locally saturated windows: {3: 66, 4: 148, 5: 256, 6: 458, 7: 652, 8: 960, 9: 1160}
+lemma tests: {'extension': 2, 'first 3': 2, 'blank 4/4': 80}
+PASS. Finite tests only. See the proof for arbitrary n.
